@@ -1,0 +1,1069 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		485A331E021DC49EC9006EAD = {
+			isa = PBXBuildFile;
+			fileRef = B4DDF97DB7D15ED12466E608;
+		};
+		043B13C9614903456D87C4CB = {
+			isa = PBXBuildFile;
+			fileRef = 240FD1CDC5BE61B233E973F0;
+		};
+		72D091721CB6C4318014D2A0 = {
+			isa = PBXBuildFile;
+			fileRef = B13CBE63D8FFCA3ED82BD234;
+		};
+		F943C8ECB8036747C94DE36E = {
+			isa = PBXBuildFile;
+			fileRef = 01C6AE93CD0FFA5BE829E67C;
+		};
+		9D989DC4C46F829AD780DA5D = {
+			isa = PBXBuildFile;
+			fileRef = 86E8D40B86D33239200867EE;
+		};
+		F25CEE431EC60FB17E1E89C8 = {
+			isa = PBXBuildFile;
+			fileRef = 0A621EBE5EE82AB8737B5201;
+		};
+		971F858CD70A516D88ABE07C = {
+			isa = PBXBuildFile;
+			fileRef = 0DA88D96C53072A9D0FC0BBD;
+		};
+		80436EBB2649C3246E8A0C75 = {
+			isa = PBXBuildFile;
+			fileRef = 5FCA7EB36B618490B6498051;
+		};
+		EA1D683FF37917B5A298D85D = {
+			isa = PBXBuildFile;
+			fileRef = 823FC203F366D3614D29F31A;
+		};
+		0D08051D9FD419A0115C490F = {
+			isa = PBXBuildFile;
+			fileRef = AFD105D440503A570E3319D2;
+		};
+		1A2B4C6604CBC5FF4121AD38 = {
+			isa = PBXBuildFile;
+			fileRef = 445C31EF22A07A19D446A332;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		05303DDCD69A8298D5C039DB = {
+			isa = PBXBuildFile;
+			fileRef = B4DDF97DB7D15ED12466E608;
+		};
+		512F29EDDC26596405238AF3 = {
+			isa = PBXBuildFile;
+			fileRef = 01C6AE93CD0FFA5BE829E67C;
+		};
+		8D2B195F1DE95404F308D60D = {
+			isa = PBXBuildFile;
+			fileRef = 551C1DF307BC51D79266DB0B;
+		};
+		AFF3A14BCCF15B53576B0FAF = {
+			isa = PBXBuildFile;
+			fileRef = 0DA88D96C53072A9D0FC0BBD;
+		};
+		E3D1084AF80F612595ADB8F2 = {
+			isa = PBXBuildFile;
+			fileRef = 5FCA7EB36B618490B6498051;
+		};
+		38A64D2FE1D61E9D3838EF2B = {
+			isa = PBXBuildFile;
+			fileRef = 823FC203F366D3614D29F31A;
+		};
+		802717538DADD1AB241B1A61 = {
+			isa = PBXBuildFile;
+			fileRef = B4DDF97DB7D15ED12466E608;
+		};
+		5A6B60252A39E73F7699C6A7 = {
+			isa = PBXBuildFile;
+			fileRef = 240FD1CDC5BE61B233E973F0;
+		};
+		E33BF4DB86C01C07FC9D89BA = {
+			isa = PBXBuildFile;
+			fileRef = B13CBE63D8FFCA3ED82BD234;
+		};
+		7C2498C0307312970A70A8E1 = {
+			isa = PBXBuildFile;
+			fileRef = CAFD4AF8DD6CE6A1801587FB;
+		};
+		12A3EC5B38CF152B5621F6CF = {
+			isa = PBXBuildFile;
+			fileRef = 9524194E26CCBB8EB5087111;
+		};
+		BEBAB7BB31D4600EB3B450A9 = {
+			isa = PBXBuildFile;
+			fileRef = 34366623A27E061253F0402C;
+		};
+		4AEFCDF450B802D817D2C8FD = {
+			isa = PBXBuildFile;
+			fileRef = 0BCF29B45C87820BF7571FA8;
+		};
+		23D380401D7D034D332C46FF = {
+			isa = PBXBuildFile;
+			fileRef = 4B879B7C7393433ECF911DFB;
+		};
+		541AF26B0D3C851E528F5183 = {
+			isa = PBXBuildFile;
+			fileRef = 4FE9FF971BBBBAC1969D755A;
+		};
+		2986EA795302EDCBB62F70E9 = {
+			isa = PBXBuildFile;
+			fileRef = AFD105D440503A570E3319D2;
+		};
+		8C4321BB72090ACC392234A7 = {
+			isa = PBXBuildFile;
+			fileRef = BCC3FED4DC798A816C16F5C9;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		ABA96886BDB2582216680721 = {
+			isa = PBXBuildFile;
+			fileRef = B4DDF97DB7D15ED12466E608;
+		};
+		51AABAEA8E433E19A833BC18 = {
+			isa = PBXBuildFile;
+			fileRef = CAFD4AF8DD6CE6A1801587FB;
+		};
+		EE478192A2D2F6349D7763E9 = {
+			isa = PBXBuildFile;
+			fileRef = 201632B6FA77C2C8B89A7B44;
+		};
+		7F1A40F08C7384BE0CD23208 = {
+			isa = PBXBuildFile;
+			fileRef = 47877214B446300B173DF04F;
+		};
+		2C436F8AA7BF8DF7511AF093 = {
+			isa = PBXBuildFile;
+			fileRef = 4FE9FF971BBBBAC1969D755A;
+		};
+		AA2E901F3864F0D0D03F0154 = {
+			isa = PBXBuildFile;
+			fileRef = A58FD0388EBACD45E5D84CF4;
+		};
+		F5A0C84B5573FA98E92DBE52 = {
+			isa = PBXBuildFile;
+			fileRef = 7F38D4DFCBF83EB519FCE4A8;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CAA020F33CB3C61AE32048B8 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702;
+			proxyType = 1;
+			remoteGlobalIDString = 7FBED377B0A8893755284CA5;
+			remoteInfo = "Activity Monitor";
+		};
+		BB1E14755B0616B3CD8CBFD8 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702;
+			proxyType = 1;
+			remoteGlobalIDString = 77D388FFD5C483195C300391;
+			remoteInfo = "Launch Blocker";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7C6274631D28C0CB04311643 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A2B4C6604CBC5FF4121AD38,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			name = "Embed App Extensions";
+		};
+		C95CF24D265E9C1DEFC4DF08 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C4321BB72090ACC392234A7,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			dstPath = "$(SYSTEM_EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			name = "Embed System Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B4DDF97DB7D15ED12466E608 = {
+			isa = PBXFileReference;
+			name = FocusSession.swift;
+			path = Shared/FocusSession.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		240FD1CDC5BE61B233E973F0 = {
+			isa = PBXFileReference;
+			name = FocusDashboard.swift;
+			path = Shared/FocusDashboard.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		B13CBE63D8FFCA3ED82BD234 = {
+			isa = PBXFileReference;
+			name = FocusLockApp.swift;
+			path = Shared/FocusLockApp.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		AFD105D440503A570E3319D2 = {
+			isa = PBXFileReference;
+			name = Assets.xcassets;
+			path = Shared/Assets.xcassets;
+			lastKnownFileType = folder.assetcatalog;
+			sourceTree = "<group>";
+		};
+		01C6AE93CD0FFA5BE829E67C = {
+			isa = PBXFileReference;
+			name = IOSBlocking.swift;
+			path = iOS/IOSBlocking.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		86E8D40B86D33239200867EE = {
+			isa = PBXFileReference;
+			name = IOSFocusModel.swift;
+			path = iOS/IOSFocusModel.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		0A621EBE5EE82AB8737B5201 = {
+			isa = PBXFileReference;
+			name = IOSAppSelection.swift;
+			path = iOS/IOSAppSelection.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		551C1DF307BC51D79266DB0B = {
+			isa = PBXFileReference;
+			name = FocusActivityMonitor.swift;
+			path = iOS/Monitor/FocusActivityMonitor.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		CAFD4AF8DD6CE6A1801587FB = {
+			isa = PBXFileReference;
+			name = MacBlockingProtocol.swift;
+			path = macOS/MacBlockingProtocol.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		9524194E26CCBB8EB5087111 = {
+			isa = PBXFileReference;
+			name = MacExtensionClient.swift;
+			path = macOS/MacExtensionClient.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		34366623A27E061253F0402C = {
+			isa = PBXFileReference;
+			name = MacFocusModel.swift;
+			path = macOS/MacFocusModel.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		0BCF29B45C87820BF7571FA8 = {
+			isa = PBXFileReference;
+			name = MacAppSelection.swift;
+			path = macOS/MacAppSelection.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		201632B6FA77C2C8B89A7B44 = {
+			isa = PBXFileReference;
+			name = MacEnforcer.swift;
+			path = macOS/Blocker/MacEnforcer.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		47877214B446300B173DF04F = {
+			isa = PBXFileReference;
+			name = main.swift;
+			path = macOS/Blocker/main.swift;
+			lastKnownFileType = sourcecode.swift;
+			sourceTree = "<group>";
+		};
+		557773685AC5433A9C20943D = {
+			isa = PBXFileReference;
+			name = "Blocker-Bridging-Header.h";
+			path = "macOS/Blocker/Blocker-Bridging-Header.h";
+			lastKnownFileType = sourcecode.c.h;
+			sourceTree = "<group>";
+		};
+		E9289541AD2F7598F3163983 = {
+			isa = PBXFileReference;
+			name = Identifiers.xcconfig;
+			path = Configuration/Identifiers.xcconfig;
+			lastKnownFileType = text.xcconfig;
+			sourceTree = "<group>";
+		};
+		A426F81A18932AFF6D33E91F = {
+			isa = PBXFileReference;
+			name = "iOS-App.plist";
+			path = "Configuration/iOS-App.plist";
+			lastKnownFileType = text.plist.xml;
+			sourceTree = "<group>";
+		};
+		E89D5562CF07AAE09B57080D = {
+			isa = PBXFileReference;
+			name = "iOS-Monitor.plist";
+			path = "Configuration/iOS-Monitor.plist";
+			lastKnownFileType = text.plist.xml;
+			sourceTree = "<group>";
+		};
+		E963AA6B13D0D6C6FE48C2B1 = {
+			isa = PBXFileReference;
+			name = iOS.entitlements;
+			path = Configuration/iOS.entitlements;
+			lastKnownFileType = text.plist.entitlements;
+			sourceTree = "<group>";
+		};
+		EF1B87F43C05507DC655576D = {
+			isa = PBXFileReference;
+			name = "Mac-App.plist";
+			path = "Configuration/Mac-App.plist";
+			lastKnownFileType = text.plist.xml;
+			sourceTree = "<group>";
+		};
+		7363315710F9B982653FF770 = {
+			isa = PBXFileReference;
+			name = "Mac-Blocker.plist";
+			path = "Configuration/Mac-Blocker.plist";
+			lastKnownFileType = text.plist.xml;
+			sourceTree = "<group>";
+		};
+		A33AF59E9D4335F51428C513 = {
+			isa = PBXFileReference;
+			name = "Mac-App.entitlements";
+			path = "Configuration/Mac-App.entitlements";
+			lastKnownFileType = text.plist.entitlements;
+			sourceTree = "<group>";
+		};
+		C7A573ED9EB8BECCF9F5146E = {
+			isa = PBXFileReference;
+			name = "Mac-Blocker.entitlements";
+			path = "Configuration/Mac-Blocker.entitlements";
+			lastKnownFileType = text.plist.entitlements;
+			sourceTree = "<group>";
+		};
+		0DA88D96C53072A9D0FC0BBD = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = FamilyControls.framework;
+			path = System/Library/Frameworks/FamilyControls.framework;
+			sourceTree = SDKROOT;
+		};
+		5FCA7EB36B618490B6498051 = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = ManagedSettings.framework;
+			path = System/Library/Frameworks/ManagedSettings.framework;
+			sourceTree = SDKROOT;
+		};
+		823FC203F366D3614D29F31A = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = DeviceActivity.framework;
+			path = System/Library/Frameworks/DeviceActivity.framework;
+			sourceTree = SDKROOT;
+		};
+		4B879B7C7393433ECF911DFB = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = SystemExtensions.framework;
+			path = System/Library/Frameworks/SystemExtensions.framework;
+			sourceTree = SDKROOT;
+		};
+		4FE9FF971BBBBAC1969D755A = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = Security.framework;
+			path = System/Library/Frameworks/Security.framework;
+			sourceTree = SDKROOT;
+		};
+		A58FD0388EBACD45E5D84CF4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.text-based-dylib-definition";
+			name = libEndpointSecurity.tbd;
+			path = usr/lib/libEndpointSecurity.tbd;
+			sourceTree = SDKROOT;
+		};
+		7F38D4DFCBF83EB519FCE4A8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.text-based-dylib-definition";
+			name = libbsm.tbd;
+			path = usr/lib/libbsm.tbd;
+			sourceTree = SDKROOT;
+		};
+		FA88E74E28E3B9F73FE60104 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = "Focus Lock.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		445C31EF22A07A19D446A332 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = FocusLockMonitor.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		27A0755EB5F50326551D9904 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = "Focus Lock.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		BCC3FED4DC798A816C16F5C9 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.system-extension";
+			includeInIndex = 0;
+			path = "$(FOCUSLOCK_MAC_EXTENSION_ID).systemextension";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6D058E0680EA1402E1EAE473 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				971F858CD70A516D88ABE07C,
+				80436EBB2649C3246E8A0C75,
+				EA1D683FF37917B5A298D85D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E635B0AF0E8DAEC666E161E = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFF3A14BCCF15B53576B0FAF,
+				E3D1084AF80F612595ADB8F2,
+				38A64D2FE1D61E9D3838EF2B,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70DF2333ADF0C9CF06008E31 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23D380401D7D034D332C46FF,
+				541AF26B0D3C851E528F5183,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5294958B6F8D932493256AD9 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C436F8AA7BF8DF7511AF093,
+				AA2E901F3864F0D0D03F0154,
+				F5A0C84B5573FA98E92DBE52,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AE7805B56D1DCAFAA071416F = {
+			isa = PBXGroup;
+			children = (
+				FA88E74E28E3B9F73FE60104,
+				445C31EF22A07A19D446A332,
+				27A0755EB5F50326551D9904,
+				BCC3FED4DC798A816C16F5C9,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B8A7C4C7C43B9A2F11EEEA63 = {
+			isa = PBXGroup;
+			children = (
+				B4DDF97DB7D15ED12466E608,
+				240FD1CDC5BE61B233E973F0,
+				B13CBE63D8FFCA3ED82BD234,
+				AFD105D440503A570E3319D2,
+			);
+			name = Shared;
+			sourceTree = "<group>";
+		};
+		ED1D339C2F7345DB0DD72BD9 = {
+			isa = PBXGroup;
+			children = (
+				01C6AE93CD0FFA5BE829E67C,
+				86E8D40B86D33239200867EE,
+				0A621EBE5EE82AB8737B5201,
+				551C1DF307BC51D79266DB0B,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		0112514560F5BC5CF1ECEF39 = {
+			isa = PBXGroup;
+			children = (
+				CAFD4AF8DD6CE6A1801587FB,
+				9524194E26CCBB8EB5087111,
+				34366623A27E061253F0402C,
+				0BCF29B45C87820BF7571FA8,
+				201632B6FA77C2C8B89A7B44,
+				47877214B446300B173DF04F,
+				557773685AC5433A9C20943D,
+			);
+			name = macOS;
+			sourceTree = "<group>";
+		};
+		341E6928838892729241ECD7 = {
+			isa = PBXGroup;
+			children = (
+				E9289541AD2F7598F3163983,
+				A426F81A18932AFF6D33E91F,
+				E89D5562CF07AAE09B57080D,
+				E963AA6B13D0D6C6FE48C2B1,
+				EF1B87F43C05507DC655576D,
+				7363315710F9B982653FF770,
+				A33AF59E9D4335F51428C513,
+				C7A573ED9EB8BECCF9F5146E,
+			);
+			name = Configuration;
+			sourceTree = "<group>";
+		};
+		3C3E84839B99B59B50C6F000 = {
+			isa = PBXGroup;
+			children = (
+				0DA88D96C53072A9D0FC0BBD,
+				5FCA7EB36B618490B6498051,
+				823FC203F366D3614D29F31A,
+				4B879B7C7393433ECF911DFB,
+				4FE9FF971BBBBAC1969D755A,
+				A58FD0388EBACD45E5D84CF4,
+				7F38D4DFCBF83EB519FCE4A8,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		0035FE99EA2940F7FA633A58 = {
+			isa = PBXGroup;
+			children = (
+				B8A7C4C7C43B9A2F11EEEA63,
+				ED1D339C2F7345DB0DD72BD9,
+				0112514560F5BC5CF1ECEF39,
+				341E6928838892729241ECD7,
+				3C3E84839B99B59B50C6F000,
+				AE7805B56D1DCAFAA071416F,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD08CBE989B41263EA866E36 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CBB408AF0A04564607EE2DE;
+			buildPhases = (
+				25ADA2121AF0827E2C0FF051,
+				6D058E0680EA1402E1EAE473,
+				9CFBB40366025ACE621AEF8F,
+				7C6274631D28C0CB04311643,
+			);
+			buildRules = ();
+			dependencies = (
+				944404B534DEE32E65C53EC7,
+			);
+			name = "Focus Lock iOS";
+			packageProductDependencies = ();
+			productName = "Focus Lock";
+			productReference = FA88E74E28E3B9F73FE60104;
+			productType = "com.apple.product-type.application";
+		};
+		7FBED377B0A8893755284CA5 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BAAAA0029F2F7F61554E2545;
+			buildPhases = (
+				232F6FFE25EF0DD64A8FBD73,
+				3E635B0AF0E8DAEC666E161E,
+				2896BFD818A3FF31DB7ACE4F,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "Activity Monitor";
+			packageProductDependencies = ();
+			productName = FocusLockMonitor;
+			productReference = 445C31EF22A07A19D446A332;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5007BFFDD6B9BFBA5337FD25 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 43B9842C62F3F68B8EEAF5A3;
+			buildPhases = (
+				6F716781213F36D24EB65469,
+				70DF2333ADF0C9CF06008E31,
+				C2E7FA2313332D6647A7F333,
+				C95CF24D265E9C1DEFC4DF08,
+			);
+			buildRules = ();
+			dependencies = (
+				F8AA8677EC9D72CF284FC6DE,
+			);
+			name = "Focus Lock macOS";
+			packageProductDependencies = ();
+			productName = "Focus Lock";
+			productReference = 27A0755EB5F50326551D9904;
+			productType = "com.apple.product-type.application";
+		};
+		77D388FFD5C483195C300391 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1260A6786680ED4A6F7EFAF8;
+			buildPhases = (
+				AF059DF9E420BEB638CA9356,
+				5294958B6F8D932493256AD9,
+				06024E1A1248C21B1372EDD1,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "Launch Blocker";
+			packageProductDependencies = ();
+			productName = "$(FOCUSLOCK_MAC_EXTENSION_ID)";
+			productReference = BCC3FED4DC798A816C16F5C9;
+			productType = "com.apple.product-type.system-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		244210E48437B6556980A702 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					BD08CBE989B41263EA866E36 = {
+						CreatedOnToolsVersion = 16.0;
+						SystemCapabilities = {
+							com.apple.FamilyControls = {
+								enabled = 1;
+							};
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+					7FBED377B0A8893755284CA5 = {
+						CreatedOnToolsVersion = 16.0;
+						SystemCapabilities = {
+							com.apple.FamilyControls = {
+								enabled = 1;
+							};
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+					5007BFFDD6B9BFBA5337FD25 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					77D388FFD5C483195C300391 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 1C92AB85867A62A69844F213;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0035FE99EA2940F7FA633A58;
+			productRefGroup = AE7805B56D1DCAFAA071416F;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BD08CBE989B41263EA866E36,
+				7FBED377B0A8893755284CA5,
+				5007BFFDD6B9BFBA5337FD25,
+				77D388FFD5C483195C300391,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9CFBB40366025ACE621AEF8F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D08051D9FD419A0115C490F,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2896BFD818A3FF31DB7ACE4F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2E7FA2313332D6647A7F333 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2986EA795302EDCBB62F70E9,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		06024E1A1248C21B1372EDD1 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25ADA2121AF0827E2C0FF051 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				485A331E021DC49EC9006EAD,
+				043B13C9614903456D87C4CB,
+				72D091721CB6C4318014D2A0,
+				F943C8ECB8036747C94DE36E,
+				9D989DC4C46F829AD780DA5D,
+				F25CEE431EC60FB17E1E89C8,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		232F6FFE25EF0DD64A8FBD73 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				05303DDCD69A8298D5C039DB,
+				512F29EDDC26596405238AF3,
+				8D2B195F1DE95404F308D60D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6F716781213F36D24EB65469 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				802717538DADD1AB241B1A61,
+				5A6B60252A39E73F7699C6A7,
+				E33BF4DB86C01C07FC9D89BA,
+				7C2498C0307312970A70A8E1,
+				12A3EC5B38CF152B5621F6CF,
+				BEBAB7BB31D4600EB3B450A9,
+				4AEFCDF450B802D817D2C8FD,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF059DF9E420BEB638CA9356 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABA96886BDB2582216680721,
+				51AABAEA8E433E19A833BC18,
+				EE478192A2D2F6349D7763E9,
+				7F1A40F08C7384BE0CD23208,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		944404B534DEE32E65C53EC7 = {
+			isa = PBXTargetDependency;
+			target = 7FBED377B0A8893755284CA5;
+			targetProxy = CAA020F33CB3C61AE32048B8;
+		};
+		F8AA8677EC9D72CF284FC6DE = {
+			isa = PBXTargetDependency;
+			target = 77D388FFD5C483195C300391;
+			targetProxy = BB1E14755B0616B3CD8CBFD8;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		184B519F8E1416CCE38CFFD7 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E9289541AD2F7598F3163983;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				SWIFT_VERSION = 5.0;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		A824290273A346217D9BE6F4 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E9289541AD2F7598F3163983;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				SWIFT_VERSION = 5.0;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		83D1E39F63D496A8199C383E = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = Configuration/iOS.entitlements;
+				PRODUCT_NAME = "Focus Lock";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FOCUSLOCK_IOS_APP_ID)";
+				INFOPLIST_FILE = "Configuration/iOS-App.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		10958667889CEC292DABD660 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = Configuration/iOS.entitlements;
+				PRODUCT_NAME = "Focus Lock";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FOCUSLOCK_IOS_APP_ID)";
+				INFOPLIST_FILE = "Configuration/iOS-App.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Release;
+		};
+		C3C91C087D3713AD59EDEABA = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = Configuration/iOS.entitlements;
+				PRODUCT_NAME = FocusLockMonitor;
+				PRODUCT_MODULE_NAME = FocusLockMonitor;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FOCUSLOCK_IOS_MONITOR_ID)";
+				INFOPLIST_FILE = "Configuration/iOS-Monitor.plist";
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		CAEAC0E7138B27A2F7A61906 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = Configuration/iOS.entitlements;
+				PRODUCT_NAME = FocusLockMonitor;
+				PRODUCT_MODULE_NAME = FocusLockMonitor;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FOCUSLOCK_IOS_MONITOR_ID)";
+				INFOPLIST_FILE = "Configuration/iOS-Monitor.plist";
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+			};
+			name = Release;
+		};
+		3E536B8B162CAD2ECD68E457 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				PRODUCT_NAME = "Focus Lock";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FOCUSLOCK_MAC_APP_ID)";
+				INFOPLIST_FILE = "Configuration/Mac-App.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIconMac;
+				CODE_SIGN_ENTITLEMENTS = "Configuration/Mac-App.entitlements";
+				ENABLE_APP_SANDBOX = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		BF0C61A3F3DE3CCDEEE574AF = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				PRODUCT_NAME = "Focus Lock";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FOCUSLOCK_MAC_APP_ID)";
+				INFOPLIST_FILE = "Configuration/Mac-App.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIconMac;
+				CODE_SIGN_ENTITLEMENTS = "Configuration/Mac-App.entitlements";
+				ENABLE_APP_SANDBOX = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+			};
+			name = Release;
+		};
+		534E5260D19CA6CB0F12FC9D = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				PRODUCT_NAME = "$(FOCUSLOCK_MAC_EXTENSION_ID)";
+				PRODUCT_MODULE_NAME = FocusLockBlocker;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FOCUSLOCK_MAC_EXTENSION_ID)";
+				INFOPLIST_FILE = "Configuration/Mac-Blocker.plist";
+				CODE_SIGN_ENTITLEMENTS = "Configuration/Mac-Blocker.entitlements";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "macOS/Blocker/Blocker-Bridging-Header.h";
+				ENABLE_APP_SANDBOX = NO;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		CA23AF6C716DA8FB817E5256 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				PRODUCT_NAME = "$(FOCUSLOCK_MAC_EXTENSION_ID)";
+				PRODUCT_MODULE_NAME = FocusLockBlocker;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FOCUSLOCK_MAC_EXTENSION_ID)";
+				INFOPLIST_FILE = "Configuration/Mac-Blocker.plist";
+				CODE_SIGN_ENTITLEMENTS = "Configuration/Mac-Blocker.entitlements";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "macOS/Blocker/Blocker-Bridging-Header.h";
+				ENABLE_APP_SANDBOX = NO;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1C92AB85867A62A69844F213 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				184B519F8E1416CCE38CFFD7,
+				A824290273A346217D9BE6F4,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7CBB408AF0A04564607EE2DE = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83D1E39F63D496A8199C383E,
+				10958667889CEC292DABD660,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BAAAA0029F2F7F61554E2545 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3C91C087D3713AD59EDEABA,
+				CAEAC0E7138B27A2F7A61906,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		43B9842C62F3F68B8EEAF5A3 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E536B8B162CAD2ECD68E457,
+				BF0C61A3F3DE3CCDEEE574AF,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1260A6786680ED4A6F7EFAF8 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				534E5260D19CA6CB0F12FC9D,
+				CA23AF6C716DA8FB817E5256,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 244210E48437B6556980A702;
+}
